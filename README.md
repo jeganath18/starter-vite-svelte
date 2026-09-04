@@ -9,7 +9,7 @@ you start from something real instead of a blank screen.
 
 ## Deploy to ngris
 
-[![Deploy to ngris](https://ngris.com/deploy-badge.svg)](https://dashboard.ngris.com/new?repo=https%3A%2F%2Fgithub.com%2Fngris-edge%2Fstarter-vite-svelte)
+[![Deploy to ngris](https://ngris.com/deploy-badge.svg)](https://dashboard.ngris.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fngris-edge%2Fstarter-vite-svelte)
 
 One click: ngris clones this repo, runs `npm install && npm run build`, detects
 Vite, and serves the generated `dist/` on the edge. Every push redeploys.
